@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SakuKeluarga — Anggaran Rumah Tangga Keluarga Wijaya</title>
+<meta name="description" content="SakuKeluarga: situs anggaran rumah tangga — ringkasan bulanan, transaksi, amplop anggaran, tabungan, tagihan, dan laporan untuk Keluarga Wijaya.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand-row">
+    <span class="brand">Saku<em>Keluarga</em></span>
+    <span class="tagline">Anggaran rumah tangga Keluarga Wijaya — Bandung</span>
+    <label class="month-pick">Bulan
+      <select id="month" aria-label="Pilih bulan">
+        <option value="2026-09">September 2026</option>
+        <option value="2026-10">Oktober 2026</option>
+        <option value="2026-11" selected>November 2026</option>
+      </select>
+    </label>
+  </div>
+  <nav aria-label="Bagian situs">
+    <a href="#/">Beranda</a>
+    <a href="#/transaksi">Transaksi</a>
+    <a href="#/anggaran">Anggaran</a>
+    <a href="#/tabungan">Tabungan</a>
+    <a href="#/tagihan">Tagihan</a>
+    <a href="#/laporan">Laporan</a>
+    <a href="#/panduan">Panduan</a>
+  </nav>
+</header>
+<main id="view"></main>
+<footer>
+  <p>SakuKeluarga — situs anggaran rumah tangga statis. Keluarga Wijaya adalah keluarga fiktif; semua angka adalah contoh yang konsisten dan dihitung dari transaksi yang tercatat di situs ini. Berjalan offline, tanpa jaringan.</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
